@@ -16,13 +16,8 @@ function Layout() {
         </nav>
       </header>
 
-      <aside className={styles.sidebar}>
-        <h3>Фильтры</h3>
-        <p>Здесь будут фильтры</p>
-      </aside>
-
       <main className={styles.main}>
-        <Outlet /> {/* Сюда будут рендериться страницы */}
+        <Outlet />
       </main>
 
       <footer className={styles.footer}>

@@ -1,10 +1,10 @@
 .layout {
   display: grid;
   grid-template-areas:
-    "header header"
-    "sidebar main"
-    "footer footer";
-  grid-template-columns: 250px 1fr;
+    "header"
+    "main"
+    "footer";
+  grid-template-columns: 1fr;
   grid-template-rows: auto 1fr auto;
   min-height: 100vh;
 }
@@ -19,13 +19,6 @@
   align-items: center;
 }
 
-.sidebar {
-  grid-area: sidebar;
-  padding: var(--spacing-md);
-  background-color: var(--color-surface);
-  border-right: 1px solid var(--border-color);
-}
-
 .main {
   grid-area: main;
   padding: var(--spacing-lg);
@@ -37,15 +30,4 @@
   padding: var(--spacing-md);
   border-top: 1px solid var(--border-color);
   color: var(--color-text-muted);
-}
-
-@media (max-width: 768px) {
-  .layout {
-    grid-template-areas:
-      "header"
-      "main"
-      "sidebar"
-      "footer";
-    grid-template-columns: 1fr;
-  }
 }

@@ -1,16 +1,26 @@
-# React + Vite
+# Интернет-магазин электроники (Вариант 1)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Итоговый проект по дисциплине «Разработка web-приложений». SPA-приложение на React с каталогом товаров, корзиной и оформлением заказа.
 
-Currently, two official plugins are available:
+## Технологический стек
+* React 19
+* Vite
+* React Router DOM (v6)
+* CSS Modules + CSS Grid / Flexbox
+* Context API + localStorage
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Реализованный функционал
+* Каталог товаров с поиском (useDebounce) и фильтрами (категория, цена, в наличии).
+* Карточка товара с динамическим маршрутом (/product/:id).
+* Корзина с изменением количества и подсчетом итога (useMemo).
+* Форма оформления заказа с валидацией и a11y (aria-invalid, role="alert").
+* Страница 404.
 
-## React Compiler
+## Инструкция по запуску
+1. Клонируйте репозиторий.
+2. Установите зависимости: `npm install`.
+3. Запустите сервер: `npm run dev`.
+4. Сборка: `npm run build`.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Источник данных
+Данные хранятся в `src/api/productsApi.js` в виде локального мок-массива (Data URI для картинок). Корзина сохраняется в localStorage.
